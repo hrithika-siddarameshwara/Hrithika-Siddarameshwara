@@ -1,86 +1,149 @@
-# Hrithika Siddarameshwara
+ <div align="center">
 
-<p align="center">
-  <strong>Research. Design. Engineer.</strong>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:312e81&height=190&section=header&text=Hrithika%20Siddarameshwara&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Research%20%7C%20Design%20%7C%20Engineer&descAlignY=60&descSize=16" width="100%" />
 
-<p align="center">
-  Software Engineering &nbsp;|&nbsp; Full-Stack Development &nbsp;|&nbsp; AI/ML &nbsp;|&nbsp; Quantum Computing
-</p>
+### Software Engineering · Intelligent Systems · Applied AI/ML
+
+*Exploring ideas, understanding systems, and building software with purpose.*
+
+</div>
 
 ---
 
-## About
+## About Me
 
-I approach software engineering through research, thoughtful design, and practical problem-solving. I enjoy understanding complex problems, exploring possible approaches, and developing software that turns ideas into useful systems.
+I'm an MCA student at PES University with a strong interest in software engineering and intelligent systems.
 
-My interests span full-stack development, intelligent applications, machine learning, and emerging computing technologies. I value strong fundamentals, continuous learning, and engineering decisions grounded in understanding.
+I enjoy the process behind building technology: investigating a problem, understanding its foundations, evaluating possible approaches, and translating ideas into practical solutions. My work and learning span full-stack development, machine learning, backend engineering, and experimental research in quantum computing.
 
-- **Education:** Master of Computer Applications (MCA), PES University
-- **Focus:** Software engineering and intelligent applications
-- **Interests:** Backend systems, AI/ML, and quantum computing
-- **Approach:** Understand the problem, evaluate the possibilities, and build with purpose.
+I believe good engineering is not just about making something work. It's about understanding why it works, recognising its limitations, and continuously finding ways to make it better.
 
-## Technical Skills
+| | |
+|---|---|
+| 🎓 | Pursuing Master of Computer Applications at PES University |
+| 💻 | Interested in full-stack and backend engineering |
+| 🧠 | Exploring machine learning and intelligent applications |
+| ⚛️ | Working on quantum circuit reliability research |
+| 🎯 | Building strong foundations in software engineering and problem-solving |
 
-**Programming:** Java · Python · JavaScript · TypeScript
+---
 
-**Frontend:** React · HTML5 · CSS3 · Vite
+## Technologies & Tools
 
-**Backend:** Spring Boot · FastAPI
+<div align="center">
 
-**Databases:** MySQL · PostgreSQL
+**Programming Languages**
 
-**AI & Data:** Scikit-learn · Pandas · NumPy
+![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6)
 
-**Tools:** Git · GitHub · Docker
+**Frontend & Backend**
 
-## Selected Projects
+![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-111827?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=009688)
 
-### [StockPilot — Retail Inventory & Demand Intelligence](https://github.com/hrithika-siddarameshwara/StockPilot)
+**Databases & Machine Learning**
 
-A full-stack inventory management and demand-forecasting prototype designed for small retailers.
+![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=150458)
+![NumPy](https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy&logoColor=013243)
 
-**Technology:** React, TypeScript, Java, Spring Boot, Python, FastAPI, Scikit-learn, PostgreSQL, Docker.
+**Tools & Platforms**
 
-- Developed inventory and sales management functionality.
-- Implemented transactional stock deduction and validation.
-- Built a demand-forecasting service with a Random Forest training pipeline.
-- Added an explicitly labelled moving-average fallback.
-- Configured Docker Compose and automated testing workflows.
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=ffffff)
+![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED)
 
-### [Quantum Circuit Reliability Prediction & Cross-Environment Optimization](https://github.com/hrithika-siddarameshwara/Quantum-Circuit-Reliability-Optimization_Cross_Tranfermation)
+</div>
 
-An MCA research project exploring machine learning approaches to quantum circuit error prediction and optimization-level selection across experimental noise environments.
+---
 
-**Technology:** Python, FastAPI, React, Scikit-learn, Pandas, NumPy.
+## Featured Projects
 
-- Analyzed quantum circuit structural characteristics.
-- Evaluated regression models across different experimental environments.
-- Investigated cross-environment model transferability.
-- Developed a model-based optimization-level recommendation workflow.
+### 📦 StockPilot — Retail Inventory & Demand Intelligence
 
-## Current Learning
+**A full-stack inventory management and demand-forecasting prototype for small retailers.**
+
+StockPilot combines transactional inventory operations with a separately deployable machine learning forecasting service.
+
+**What I worked on:**
+- Developed a React and TypeScript inventory interface.
+- Built a Spring Boot REST API with product management and transactional sales operations.
+- Implemented stock validation and atomic stock deduction.
+- Developed a separate FastAPI forecasting service.
+- Built a Random Forest model training and evaluation pipeline using historical demand data.
+- Implemented an explicitly identified moving-average fallback when a trained model is unavailable.
+- Containerised the services using Docker Compose and added automated tests.
+
+**Technology:** `React` `TypeScript` `Java` `Spring Boot` `Python` `FastAPI` `Scikit-learn` `PostgreSQL` `Docker`
+
+[Explore StockPilot →](https://github.com/hrithika-siddarameshwara/StockPilot)
+
+---
+
+### ⚛️ Quantum Circuit Reliability Prediction & Cross-Environment Optimization
+
+**An experimental machine learning project investigating quantum circuit error prediction and optimization selection across different noise environments.**
+
+The project explores how circuit characteristics and environment-specific noise representations relate to predicted circuit error, and investigates whether machine learning can help select an optimization level.
+
+**Research and engineering work:**
+- Analyzed circuit characteristics such as gate count, circuit depth, and two-qubit gate count.
+- Studied three experimental noise environments: depolarizing, bit-flip, and readout.
+- Compared Linear Regression and Random Forest models.
+- Conducted within-environment and cross-environment evaluation experiments.
+- Developed a model-based selector that compares predicted errors across four optimization levels.
+- Built a React frontend connected to a Python FastAPI prediction backend.
+
+**Research focus:** Model evaluation, prediction reliability, and generalization across experimental environments.
+
+**Technology:** `Python` `React` `FastAPI` `Scikit-learn` `Pandas` `NumPy`
+
+[Explore Quantum Computing Project →](https://github.com/hrithika-siddarameshwara/Quantum-Circuit-Reliability-Optimization_Cross_Tranfermation)
+
+---
+
+## Currently Exploring
 
 - Data Structures and Algorithms
-- Java and Spring Boot
-- Full-stack application development
-- Machine learning and model evaluation
-- Quantum computing
-
-## GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hrithika-siddarameshwara&show_icons=true&hide_border=true&theme=default" height="150" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrithika-siddarameshwara&layout=compact&hide_border=true&theme=default" height="150" alt="Most used languages" />
-</p>
-
-## Connect
-
-[GitHub](https://github.com/hrithika-siddarameshwara) · [LinkedIn](YOUR_LINKEDIN_URL)
+- Advanced Java and Spring Boot
+- Full-stack application architecture
+- Machine learning model evaluation
+- Intelligent software systems
+- Quantum computing research
 
 ---
 
-<p align="center">
-  <em>Curiosity shapes the questions. Engineering shapes the solutions.</em>
-</p>
+## GitHub Activity
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=hrithika-siddarameshwara&theme=github-dark-blue&hide_border=true&background=0D1117)](https://github.com/hrithika-siddarameshwara)
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm interested in meaningful engineering discussions, learning opportunities, and collaborations that turn thoughtful ideas into useful technology.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/hrithika-siddarameshwara)
+
+<!-- Add your LinkedIn badge here once your profile URL is ready. -->
+
+</div>
+
+<div align="center">
+
+*Curiosity drives discovery. Engineering makes it possible.*
+
+</div>
