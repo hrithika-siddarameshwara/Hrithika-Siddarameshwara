@@ -19,12 +19,12 @@ I enjoy the process behind building technology: investigating a problem, underst
 
 I believe good engineering is not just about making something work. It's about understanding why it works, recognising its limitations, and continuously finding ways to make it better.
 
-| | |
-|---|---|
-| 🎓 | Pursuing Master of Computer Applications at PES University |
-| 💻 | Interested in full-stack and backend engineering |
-| 🧠 | Exploring machine learning and intelligent applications |
-| ⚛️ | Working on quantum circuit reliability research |
+|    |                                                                         |
+| -- | ----------------------------------------------------------------------- |
+| 🎓 | Pursuing Master of Computer Applications at PES University              |
+| 💻 | Interested in full-stack and backend engineering                        |
+| 🧠 | Exploring machine learning and intelligent applications                 |
+| ⚛️ | Working on quantum circuit reliability research                         |
 | 🎯 | Building strong foundations in software engineering and problem-solving |
 
 ---
@@ -74,6 +74,7 @@ I believe good engineering is not just about making something work. It's about u
 StockPilot combines transactional inventory operations with a separately deployable machine learning forecasting service.
 
 **What I worked on:**
+
 - Developed a React and TypeScript inventory interface.
 - Built a Spring Boot REST API with product management and transactional sales operations.
 - Implemented stock validation and atomic stock deduction.
@@ -100,6 +101,7 @@ StockPilot combines transactional inventory operations with a separately deploya
 The project explores how circuit characteristics and environment-specific noise representations relate to predicted circuit error, and investigates whether machine learning can help select an optimization level.
 
 **Research and engineering work:**
+
 - Analyzed circuit characteristics such as gate count, circuit depth, and two-qubit gate count.
 - Studied three experimental noise environments: depolarizing, bit-flip, and readout.
 - Compared Linear Regression and Random Forest models.
@@ -110,8 +112,8 @@ The project explores how circuit characteristics and environment-specific noise 
 <div align="center">
   <img src="./05_quantum_circuit_configuration.png" width="48%" />
   <img src="./04_quantum_optimization_analysis.png" width="48%" />
-  <img src="./03_quantum_circuit_output.png" width="80%" />
-  <img src="./08_quantum_prediction_history.png" width="80%" />
+  <img src="./03_quantum_circuit_output.png" width="48%" />
+  <img src="./08_quantum_prediction_history.png" width="48%" />
 </div>
 
 **Research focus:** Model evaluation, prediction reliability, and generalization across experimental environments.
