@@ -1,61 +1,47 @@
-# Hi there, I'm Hrithika Siddarameshwara! 👋
+# Hrithika Siddarameshwara
 
-### Full-Stack Developer | Java & Python | AI/ML | Quantum Computing
+<p align="center">
+  <strong>Research. Design. Engineer.</strong>
+</p>
 
-I enjoy building practical software solutions, exploring intelligent systems, and learning how technology can solve real-world problems.
-
-I'm currently pursuing my MCA and strengthening my skills in software engineering, full-stack development, machine learning and emerging computing technologies.
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 MCA student passionate about software development.
-- 💻 Interested in building full-stack applications and backend systems.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- ⚛️ Working on research-oriented projects in Quantum Computing.
-- 🌱 Continuously learning, experimenting and improving my problem-solving skills.
-- 🎯 Focused on becoming a well-rounded software engineer.
+<p align="center">
+  Software Engineering &nbsp;|&nbsp; Full-Stack Development &nbsp;|&nbsp; AI/ML &nbsp;|&nbsp; Quantum Computing
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## About
 
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+I approach software engineering through research, thoughtful design, and practical problem-solving. I enjoy understanding complex problems, exploring possible approaches, and developing software that turns ideas into useful systems.
 
-### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+My interests span full-stack development, intelligent applications, machine learning, and emerging computing technologies. I value strong fundamentals, continuous learning, and engineering decisions grounded in understanding.
 
-### Backend & Databases
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+- **Education:** Master of Computer Applications (MCA), PES University
+- **Focus:** Software engineering and intelligent applications
+- **Interests:** Backend systems, AI/ML, and quantum computing
+- **Approach:** Understand the problem, evaluate the possibilities, and build with purpose.
 
-### AI / ML & Tools
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## Technical Skills
 
----
+**Programming:** Java · Python · JavaScript · TypeScript
 
-## 🚀 Featured Projects
+**Frontend:** React · HTML5 · CSS3 · Vite
 
-### 1. StockPilot — Retail Inventory & Demand Intelligence
+**Backend:** Spring Boot · FastAPI
+
+**Databases:** MySQL · PostgreSQL
+
+**AI & Data:** Scikit-learn · Pandas · NumPy
+
+**Tools:** Git · GitHub · Docker
+
+## Selected Projects
+
+### [StockPilot — Retail Inventory & Demand Intelligence](https://github.com/hrithika-siddarameshwara/StockPilot)
 
 A full-stack inventory management and demand-forecasting prototype designed for small retailers.
 
-**Tech:** React, TypeScript, Java, Spring Boot, Python, FastAPI, Scikit-learn, PostgreSQL, Docker.
+**Technology:** React, TypeScript, Java, Spring Boot, Python, FastAPI, Scikit-learn, PostgreSQL, Docker.
 
 - Developed inventory and sales management functionality.
 - Implemented transactional stock deduction and validation.
@@ -63,47 +49,38 @@ A full-stack inventory management and demand-forecasting prototype designed for 
 - Added an explicitly labelled moving-average fallback.
 - Configured Docker Compose and automated testing workflows.
 
-🔗 [View Repository](https://github.com/Hrithika56/StockPilot)
-
-### 2. Quantum Circuit Reliability Prediction & Cross-Environment Optimization
+### [Quantum Circuit Reliability Prediction & Cross-Environment Optimization](https://github.com/hrithika-siddarameshwara/Quantum-Circuit-Reliability-Optimization_Cross_Tranfermation)
 
 An MCA research project exploring machine learning approaches to quantum circuit error prediction and optimization-level selection across experimental noise environments.
 
-**Tech:** Python, FastAPI, React, Scikit-learn, Pandas, NumPy.
+**Technology:** Python, FastAPI, React, Scikit-learn, Pandas, NumPy.
 
 - Analyzed quantum circuit structural characteristics.
 - Evaluated regression models across different experimental environments.
 - Investigated cross-environment model transferability.
 - Developed a model-based optimization-level recommendation workflow.
 
-🔗 [View Repository](https://github.com/Hrithika56/Quantum-Circuit-Reliability-Optimization_Cross_Tranfermation)
+## Current Learning
+
+- Data Structures and Algorithms
+- Java and Spring Boot
+- Full-stack application development
+- Machine learning and model evaluation
+- Quantum computing
+
+## GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hrithika-siddarameshwara&show_icons=true&hide_border=true&theme=default" height="150" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrithika-siddarameshwara&layout=compact&hide_border=true&theme=default" height="150" alt="Most used languages" />
+</p>
+
+## Connect
+
+[GitHub](https://github.com/hrithika-siddarameshwara) · [LinkedIn](YOUR_LINKEDIN_URL)
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hrithika-siddarameshwara&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hrithika-siddarameshwara&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🌱 Currently Exploring
-
-- Advanced Data Structures and Algorithms.
-- Backend development with Java and Spring Boot.
-- Full-stack application development.
-- Machine Learning and intelligent applications.
-- Quantum computing and research.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaborating and building meaningful projects.
-
-- GitHub: [@hrithika-siddarameshwara](https://github.com/hrithika-siddarameshwara)
-
----
-
-*Building, learning and growing — one project at a time.* ✨
+<p align="center">
+  <em>Curiosity shapes the questions. Engineering shapes the solutions.</em>
+</p>
