@@ -101,6 +101,33 @@ The project explores how circuit characteristics and environment-specific noise 
 - Developed a model-based selector that compares predicted errors across four optimization levels.
 - Built a React frontend connected to a Python FastAPI prediction backend.
 
+---
+
+### 📄 DocuMind — Visual Document Intelligence
+
+**A document intelligence application designed to extract, structure, and understand complex documents, including research papers.**
+
+DocuMind combines document processing, OCR, layout analysis, table extraction, and document-grounded question answering to make complex documents easier to explore and understand.
+
+**What I worked on:**
+- Developed document processing workflows for digital PDFs and scanned documents.
+- Integrated OCR using OpenCV and Tesseract.
+- Implemented layout detection for headings, paragraphs, columns, and reading order.
+- Built table extraction capabilities, including borderless table detection and CSV export.
+- Worked on handling equations, figures, and captions.
+- Developed FastAPI endpoints for document upload, retrieval, rendering, and export.
+- Implemented document-grounded question answering.
+
+**Technology:** `Python` `FastAPI` `OpenCV` `Tesseract` `OCR` `Document Intelligence`
+
+<div align="center">
+  <img src="./06_documind_document_viewer.png" width="48%" />
+  <img src="./07_documind_table_extraction.png" width="48%" />
+</div>
+
+[Explore DocuMind →](https://github.com/hrithika-siddarameshwara/DocuMind)
+
+
 **Research focus:** Model evaluation, prediction reliability, and generalization across experimental environments.
 
 **Technology:** `Python` `React` `FastAPI` `Scikit-learn` `Pandas` `NumPy`
