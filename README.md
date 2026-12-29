@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:312e81&height=190&section=header&text=Hrithika%20Siddarameshwara&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Research%20%7C%20Design%20%7C%20Engineer&descAlignY=60&descSize=16" width="100%" />
 
@@ -83,6 +84,11 @@ StockPilot combines transactional inventory operations with a separately deploya
 
 **Technology:** `React` `TypeScript` `Java` `Spring Boot` `Python` `FastAPI` `Scikit-learn` `PostgreSQL` `Docker`
 
+<div align="center">
+  <img src="./01_stockpilot_demand_forecast.png" width="48%" />
+  <img src="./02_stockpilot_dashboard.png" width="48%" />
+</div>
+
 [Explore StockPilot →](https://github.com/hrithika-siddarameshwara/StockPilot)
 
 ---
@@ -100,6 +106,19 @@ The project explores how circuit characteristics and environment-specific noise 
 - Conducted within-environment and cross-environment evaluation experiments.
 - Developed a model-based selector that compares predicted errors across four optimization levels.
 - Built a React frontend connected to a Python FastAPI prediction backend.
+
+<div align="center">
+  <img src="./05_quantum_circuit_configuration.png" width="48%" />
+  <img src="./04_quantum_optimization_analysis.png" width="48%" />
+  <img src="./03_quantum_circuit_output.png" width="80%" />
+  <img src="./08_quantum_prediction_history.png" width="80%" />
+</div>
+
+**Research focus:** Model evaluation, prediction reliability, and generalization across experimental environments.
+
+**Technology:** `Python` `React` `FastAPI` `Scikit-learn` `Pandas` `NumPy`
+
+[Explore Quantum Computing Project →](https://github.com/hrithika-siddarameshwara/Quantum-Circuit-Reliability-Optimization_Cross_Tranfermation)
 
 ---
 
@@ -126,13 +145,6 @@ DocuMind combines document processing, OCR, layout analysis, table extraction, a
 </div>
 
 [Explore DocuMind →](https://github.com/hrithika-siddarameshwara/DocuMind)
-
-
-**Research focus:** Model evaluation, prediction reliability, and generalization across experimental environments.
-
-**Technology:** `Python` `React` `FastAPI` `Scikit-learn` `Pandas` `NumPy`
-
-[Explore Quantum Computing Project →](https://github.com/hrithika-siddarameshwara/Quantum-Circuit-Reliability-Optimization_Cross_Tranfermation)
 
 ---
 
